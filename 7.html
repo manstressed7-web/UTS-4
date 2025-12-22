@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Konversi Mata Uang</title>
+    <title>Lth7Arya</title>
 </head>
 <body>
 
 <p>
     <span id="labelInput">Dolar </span>
-    <input type="number" id="nilaiuang" value="0">
+    <input type="number" id="jmlhUang" value="0">
 </p>
 
-<button onclick="konversi()">Konversi</button>
-<button onclick="tukar()">Tukar</button>
+<button onclick="knvrsi()">Konversi</button>
+<button onclick="tkr()">Tukar</button>
 
 <p>
     <span id="labelHasil">Rupiah </span>
@@ -23,8 +23,8 @@
     let mode = "dolar";
     let kurs = 15000;
 
-    function konversi() {
-        let nilai = parseFloat(document.getElementById("nilaiuang").value) || 0;
+    function knvrsi() {
+        let nilai = parseFloat(document.getElementById("jmlhUang").value) || 0;
         let hasil;
 
         if (mode === "rupiah") {
@@ -36,7 +36,7 @@
         document.getElementById("hasil").textContent = hasil;
     }
 
-    function tukar() {
+    function tkr() {
         if (mode === "rupiah") {
             mode = "dolar";
             document.getElementById("labelInput").textContent = "Dolar: ";
@@ -47,10 +47,11 @@
             document.getElementById("labelHasil").textContent = "Dolar: ";
         }
 
-        document.getElementById("nilaiuang").value = 0;
+        document.getElementById("jmlhUang").value = 0;
         document.getElementById("hasil").textContent = 0;
     }
 </script>
 
 </body>
 </html>
+
