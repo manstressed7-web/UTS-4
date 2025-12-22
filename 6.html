@@ -4,39 +4,39 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="ie=edge">
-  <title>Document</title>
+  <title>lth6Arya</title>
 </head>
 <body>
   <input type="number" id="nilaiA">
   <br>
   <input type="number" id="nilaiB">
   <br>
-  <button onclick="tambah()">+</button>
-  <button onclick="kurang()">-</button>
+  <button onclick="tmbh()">+</button>
+  <button onclick="krng()">-</button>
   <br> 
-  <button onclick="kali()">x</button>
-  <button onclick="bagi()">:</button>
+  <button onclick="kli()">x</button>
+  <button onclick="bgi()">:</button>
   <p id="hasil" style="display:inline; margin-left:10px;"></p>
   <script>
-    function tambah() {
+    function tmbh() {
       let a = parseInt(document.getElementById("nilaiA").value) || 0;
       let b = parseInt(document.getElementById("nilaiB").value) || 0;
       let hasil = a + b;
       document.getElementById("hasil").textContent = hasil;
     }
-    function kurang() {
+    function krng() {
       let a = parseInt(document.getElementById("nilaiA").value) || 0;
       let b = parseInt(document.getElementById("nilaiB").value) || 0;
       let hasil = a - b;
       document.getElementById("hasil").textContent = hasil;
     }
-    function kali() {
+    function kli() {
       let a = parseInt(document.getElementById("nilaiA").value) || 0;
       let b = parseInt(document.getElementById("nilaiB").value) || 0;
       let hasil = a * b;
       document.getElementById("hasil").textContent = hasil;
     }
-    function bagi() {
+    function bgi() {
       let a = parseInt(document.getElementById("nilaiA").value) || 0;
       let b = parseInt(document.getElementById("nilaiB").value) || 0;
       let hasil = a / b;
@@ -45,3 +45,4 @@
   </script>
 </body>
 </html>
+
