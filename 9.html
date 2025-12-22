@@ -2,13 +2,13 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Cek Kelulusan</title>
+    <title>lth9Arya</title>
 </head>
 <body>
 
     <p>
         Batas Kelulusan:
-        <input type="number" id="batas">
+        <input type="number" id="bts">
     </p>
 
     <h3>Cek Kelulusan</h3>
@@ -18,16 +18,16 @@
         <input type="number" id="nilai">
     </p>
 
-    <button onclick="cekKelulusan()">Cek</button>
+    <button onclick="ckKelulusan()">Cek</button>
 
     <p id="hasil"></p>
 
     <script>
-        function cekKelulusan() {
-            let batas = parseFloat(document.getElementById("batas").value) || 0;
+        function ckKelulusan() {
+            let batas = parseFloat(document.getElementById("bts").value) || 0;
             let nilai = parseFloat(document.getElementById("nilai").value) || 0;
 
-            if (nilai >= batas) {
+            if (nilai >= bts) {
                 document.getElementById("hasil").textContent = "Lulus";
             } else {
                 document.getElementById("hasil").textContent = "Tidak Lulus";
@@ -37,3 +37,4 @@
 
 </body>
 </html>
+
